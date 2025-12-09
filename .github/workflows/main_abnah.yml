@@ -63,4 +63,4 @@ jobs:
         with:
           app-name: 'Abnah'
           slot-name: 'Production'
-          publish-profile: ${{ secrets.AZUREAPPSERVICE_PUBLISHPROFILE_19469A99E3D04095BD46611A139DCF2C }}
+          publish-profile: ${{ secrets.AZUREAPPSERVICE_PUBLISHPROFILE_78CE96367CFF4B0CA1975B9A906082B9 }}
